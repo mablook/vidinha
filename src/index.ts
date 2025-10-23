@@ -7,7 +7,7 @@ const app = express()
 app.use(express.json())
 
 const db = new Pool({
-  connectionString: process.env.DATABASE_URL,
+  connectionString: "postgresql://postgres:bznyAXIFEaXYXFztbLrJQWgCbzSmgoOj@shuttle.proxy.rlwy.net:49402/railway",
   ssl: { rejectUnauthorized: false }
 })
 
